@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Générateur de ville · Martin Piat</title>
+  <meta name="description" content="Le générateur permet de créer le plan d’une ville fictive et de la visiter en 3D. On peut notamment choisir le tracé des rues, ajouter une rivière ou aménager des quais en bord de mer.">
+  <link rel="icon" href="images/extraterrestrial-alien.svg">
+  <script src="assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Martin Piat, accueil"><span>MP</span> Martin Piat</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="page-apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme" type="button" aria-label="Mode sombre"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+  <main>
+    <article class="story">
+      <a class="back" href="index.html#projets">← Tous les projets</a>
+      <p class="label">Génération procédurale</p>
+      <h1>Générateur de ville</h1>
+      <p class="lead">Le générateur permet de créer le plan d’une ville fictive et de la visiter en 3D. On peut notamment choisir le tracé des rues, ajouter une rivière ou aménager des quais en bord de mer.</p>
+      <div class="tags"><span>TypeScript</span><span>Three.js</span><span>SVG</span></div>
+      <figure>
+        <a href="images/harbor-Grand-panorama.jpg"><img src="images/harbor-Grand-panorama.jpg" alt="Panorama 3D d’Alderwick, ville portuaire dominée par un édifice à coupole"></a>
+        <figcaption>Alderwick, une des villes générées, vue depuis la mer.</figcaption>
+      </figure>
+      <h2>Génération du plan</h2>
+      <p>Le programme trace les rues, découpe les îlots en parcelles et place les bâtiments. Parmi les tracés disponibles figurent les grands boulevards inspirés du Paris haussmannien et le plan en damier inspiré de Kyoto.</p>
+      <p>Avec les mêmes paramètres et le même nombre de départ, une version donnée du générateur reproduit la même ville. Le plan est exportable en SVG et les paramètres peuvent être sauvegardés dans un fichier JSON.</p>
+      <div class="gallery">
+        <figure><a href="images/harbor-map.jpg"><img loading="lazy" src="images/harbor-map.jpg" alt="Plan vectoriel des îlots et des quais"></a><figcaption>Le plan de la ville au format SVG.</figcaption></figure>
+        <figure><a href="images/harbor-Boulevards.jpg"><img loading="lazy" src="images/harbor-Boulevards.jpg" alt="Vue plongeante sur les boulevards et les ponts en 3D"></a><figcaption>Les boulevards vus en 3D.</figcaption></figure>
+      </div>
+      <h2>Relief et déplacements en 3D</h2>
+      <p>La vue 3D utilise Three.js pour représenter le relief, les bâtiments et les voies de circulation. Une boutique peut donner sur une avenue et son atelier sur une ruelle située un étage plus bas.</p>
+      <p>Le calcul des itinéraires tient compte de la hauteur des rues, des portes et des paliers. On peut suivre le trajet d’une charrette depuis les quais jusqu’au marché.</p>
+      <a class="back" href="index.html#projets">← Retour aux projets</a>
+    </article>
+  </main>
+  <footer>
+    <span>© Martin Piat · Modèle d’origine <a href="https://html5up.net">HTML5 UP</a></span>
+    <a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a>
+  </footer>
+</body>
+</html>

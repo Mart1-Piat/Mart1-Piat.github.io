@@ -1,109 +1,45 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Projet - SAE</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<script>
-			(function() {
-				try {
-					var storedTheme = window.localStorage.getItem('site-theme');
-					var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-					if (storedTheme === 'dark' || (!storedTheme && prefersDark))
-						document.documentElement.classList.add('theme-dark');
-				} catch (error) {}
-			})();
-		</script>
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload project-page">
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-				<header id="header">
-					<div class="inner">
-
-						<!-- Logo -->
-							<a href="index.html" class="logo">
-								<span class="symbol"><img src="images/extraterrestrial-alien.svg" alt="" /></span><span class="title">Take me home!</span>
-							</a>
-
-						<!-- Nav -->
-							<nav>
-								<ul>
-									<li><a href="#menu"></a></li>
-								</ul>
-							</nav>
-
-					</div>
-				</header>
-
-			<!-- Menu -->
-				<nav id="menu">
-					<h2>Menu</h2>
-					<ul>
-						<li><a href="index.html">Accueil - Mes projets</a></li>
-						<li><a href="page-apropos.html">Qui suis-je?</a></li>
-						<li><a href="contact.html">Contact</a></li>
-					</ul>
-				</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-							<h1>Projet Transversal - DOO - SQL - API REST - PHP</h1>
-							<span class="image main"><img src="images/websae.jpg"/></span>
-							<p>Dans le cadre du semestre 3 du BUT Informatique, ce projet consistait à concevoir une plateforme de création et de gestion de groupes d’étudiants pour les services d’enseignement. L’objectif était de permettre l’organisation automatique de groupes à partir des informations des promotions et des étudiants.</p>
-							<p>Le système repose sur une base de données et une API REST permettant de gérer les données (étudiants, promotions, groupes) et de générer des groupes équilibrés selon différents critères. Une interface cliente interroge cette API pour accéder et modifier les données et visualiser les groupes générés.</p>
-							<p>Ce projet a permis de travailler la modélisation de données, l’utilisation de SQL dans une application, la conception orientée objet, ainsi que la mise en œuvre d’algorithmes de génération de groupes, et la création et l'interrogation d'une API REST. Il a également été réalisé en travail d’équipe, avec utilisation de Git et des livrables techniques réguliers.</p>
-
-						</div>
-
-					</div>
-
-				<!-- Footer -->
-				<footer id="footer">
-					<div class="inner">
-						<section>
-							<h2><a>Contact</a></h2>
-							<ul class="icons">
-								<li><a href="https://github.com/Mart1-Piat/" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-								<li><a href="+33 6 52 01 65 30" onclick=toClipboard(event,this) class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
-								<li><a href="martin98piat@gmail.com" onclick = toClipboard(event,this) class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-						</section>
-						<ul class="copyright">
-							<li>&copy; Untitled. All rights reserved</li><li>Design template: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-				</footer>
-		</div>
-
-	<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-
-
-		<!-- copier infos boutons footer -->
-		<script>
-			function toClipboard(event, element) {
-			event.preventDefault();
-
-			var text = element.getAttribute('href');
-			navigator.clipboard.writeText(text);
-
-			alert("Copié dans le presse-papier!");
-			}
-		</script>
-	</body>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Générateur de groupes étudiants · Martin Piat</title>
+  <meta name="description" content="L’application permet aux enseignants de répartir automatiquement les étudiants d’une promotion en groupes équilibrés selon plusieurs critères.">
+  <link rel="icon" href="images/extraterrestrial-alien.svg">
+  <script src="assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Martin Piat, accueil"><span>MP</span> Martin Piat</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="page-apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme" type="button" aria-label="Mode sombre"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+  <main>
+    <article class="story">
+      <a class="back" href="index.html#projets">← Tous les projets</a>
+      <p class="label">Gestion universitaire</p>
+      <h1>Générateur de groupes étudiants</h1>
+      <p class="lead">L’application permet aux enseignants de répartir automatiquement les étudiants d’une promotion en groupes équilibrés selon plusieurs critères.</p>
+      <div class="tags"><span>Java Swing</span><span>PHP</span><span>SQL</span><span>API REST</span></div>
+      <figure>
+        <a href="images/websae.jpg"><img src="images/websae.jpg" alt="Interface de recherche et de gestion des groupes étudiants"></a>
+      </figure>
+      <h2>Composition des groupes</h2>
+      <p>L’enseignant peut consulter et modifier les informations des étudiants avant de lancer la répartition. Il peut ensuite vérifier la composition de chaque groupe.</p>
+      <h2>Application Java et site web</h2>
+      <p>L’interface Java Swing et le site PHP accèdent aux données des promotions, des étudiants et des groupes par une API REST. L’application gère également les comptes utilisateurs et les droits d’accès à la base SQL.</p>
+      <a class="back" href="index.html#projets">← Retour aux projets</a>
+    </article>
+  </main>
+  <footer>
+    <span>© Martin Piat · Modèle d’origine <a href="https://html5up.net">HTML5 UP</a></span>
+    <a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a>
+  </footer>
+</body>
 </html>

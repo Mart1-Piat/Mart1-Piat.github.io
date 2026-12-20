@@ -1,106 +1,45 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Projet - Java & Java Swing</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<script>
-			(function() {
-				try {
-					if (window.localStorage.getItem('site-theme') === 'dark')
-						document.documentElement.classList.add('theme-dark');
-				} catch (error) {}
-			})();
-		</script>
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload project-page">
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-				<header id="header">
-					<div class="inner">
-
-						<!-- Logo -->
-							<a href="index.html" class="logo">
-								<span class="symbol"><img src="images/extraterrestrial-alien.svg" alt="" /></span><span class="title">Take me home!</span>
-							</a>
-
-						<!-- Nav -->
-							<nav>
-								<ul>
-									<li><a href="#menu"></a></li>
-								</ul>
-							</nav>
-
-					</div>
-				</header>
-
-			<!-- Menu -->
-				<nav id="menu">
-					<h2>Menu</h2>
-					<ul>
-						<li><a href="index.html">Accueil - Mes projets</a></li>
-						<li><a href="page-apropos.html">Qui suis-je?</a></li>
-						<li><a href="contact.html">Contact</a></li>
-					</ul>
-				</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-							<h1>Projet Java & Java Swing</h1>
-							<span class="image main"><img src="images/CIUP-page.jpg" alt="" /></span>
-							<p>Projet IUT de développement logiciel réalisé en groupe de quatres, visant à simuler la gestion administrative de la Cité Internationale Universitaire de Paris. Ce projet combinait plusieurs compétences clés acquises en cours d’IHM, de développement orienté objet et de qualité de code.</p>
-							<p>L’objectif était de concevoir une application permettant de gérer des entités comme les maisons étudiantes, les services proposés, ainsi que l’inscription et la répartition des étudiants en fonction de critères comme la nationalité ou les disponibilités. Nous avons modélisé l’ensemble des objets via un diagramme UML puis implémenté la logique métier en Java, avec une structure orientée objet rigoureuse. Les classes ont été encapsulées et générées depuis Visual Paradigm avant d’être enrichies manuellement.</p>
-							<p>Nous avons également conçu une interface utilisateur graphique avec Java Swing, en nous appuyant sur des maquettes et storyboards produits via Figma. Cette interface permettait d’interagir de manière fluide avec les fonctionnalités principales de l’application.</p>
-							<p>Enfin, une part importante du projet portait sur la qualité logicielle : maintien d’un dépôt Git collaboratif, mis en place des tests unitaires en amont de l’implémentation et auto-évaluation du code final. Ces pratiques nous ont permis d’acquérir une méthode de développement rigoureuse et collaborative, essentielle dans un contexte professionnel.</p>
-						</div>
-					</div>
-
-				<!-- Footer -->
-				<footer id="footer">
-					<div class="inner">
-						<section>
-							<h2><a href="contact.html">Contact</a></h2>
-							<ul class="icons">
-								<li><a href="https://github.com/Mart1-Piat/" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-								<li><a href="+33 6 52 01 65 30" onclick=toClipboard(event,this) class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
-								<li><a href="martin98piat@gmail.com" onclick = toClipboard(event,this) class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-						</section>
-						<ul class="copyright">
-							<li>&copy; Untitled. All rights reserved</li><li>Design template: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-				</footer>
-		</div>
-
-	<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-
-
-		<!-- copier infos boutons footer -->
-		<script>
-			function toClipboard(event, element) {
-			event.preventDefault();
-
-			var text = element.getAttribute('href');
-			navigator.clipboard.writeText(text);
-
-			alert("Copié dans le presse-papier!");
-			}
-		</script>
-	</body>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestion de résidences étudiantes · Martin Piat</title>
+  <meta name="description" content="Cette application simule la gestion des résidences de la Cité internationale universitaire de Paris. Elle regroupe les inscriptions des étudiants, les affectations et les services proposés dans chaque maison.">
+  <link rel="icon" href="images/extraterrestrial-alien.svg">
+  <script src="assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Martin Piat, accueil"><span>MP</span> Martin Piat</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="page-apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme" type="button" aria-label="Mode sombre"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+  <main>
+    <article class="story">
+      <a class="back" href="index.html#projets">← Tous les projets</a>
+      <p class="label">Application de gestion · Java</p>
+      <h1>Gestion de résidences étudiantes</h1>
+      <p class="lead">Cette application simule la gestion des résidences de la Cité internationale universitaire de Paris. Elle regroupe les inscriptions des étudiants, les affectations et les services proposés dans chaque maison.</p>
+      <div class="tags"><span>Java</span><span>Swing</span><span>UML</span></div>
+      <figure>
+        <a href="images/CIUP-page.jpg"><img src="images/CIUP-page.jpg" alt="Bâtiment de la Cité internationale universitaire de Paris"></a>
+      </figure>
+      <h2>Répartition des étudiants</h2>
+      <p>Lors de l’inscription, l’affectation à une maison tient compte de la nationalité de l’étudiant et des places disponibles.</p>
+      <h2>Interface Java Swing</h2>
+      <p>L’interface permet de consulter les maisons et leurs services et de gérer les inscriptions. Les classes Java représentent les étudiants, les maisons et les relations entre ces différents éléments.</p>
+      <a class="back" href="index.html#projets">← Retour aux projets</a>
+    </article>
+  </main>
+  <footer>
+    <span>© Martin Piat · Modèle d’origine <a href="https://html5up.net">HTML5 UP</a></span>
+    <a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a>
+  </footer>
+</body>
 </html>

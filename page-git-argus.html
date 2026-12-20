@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git Argus · Analyse de dépôts Git · Martin Piat</title>
+  <meta name="description" content="Git Argus permet de suivre l’activité d’un dépôt GitLab et de comparer les contributions des membres d’une équipe sur une période donnée.">
+  <link rel="icon" href="images/extraterrestrial-alien.svg">
+  <script src="assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Martin Piat, accueil"><span>MP</span> Martin Piat</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="page-apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme" type="button" aria-label="Mode sombre"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+  <main>
+    <article class="story">
+      <a class="back" href="index.html#projets">← Tous les projets</a>
+      <p class="label">Analyse de dépôts Git</p>
+      <h1>Git Argus</h1>
+      <p class="lead">Git Argus permet de suivre l’activité d’un dépôt GitLab et de comparer les contributions des membres d’une équipe sur une période donnée.</p>
+      <div class="tags"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>Git</span><span>GitLab</span></div>
+      <figure>
+        <a href="images/git-argus.png"><img src="images/git-argus.png" alt="Tableau de bord de Git Argus avec l’évolution du nombre de commits par semaine et leur répartition entre quatre contributeurs"></a>
+        <figcaption>Nombre de commits par semaine et par contributeur. Les noms ont été anonymisés.</figcaption>
+      </figure>
+      <h2>Tableau de bord</h2>
+      <p>Les graphiques présentent notamment le nombre de commits par semaine et leur répartition entre les contributeurs. Un tableau récapitule le nombre de lignes ajoutées et supprimées pour chacun.</p>
+      <h2>Gestion des alias</h2>
+      <p>Les commits d’une même personne peuvent apparaître sous plusieurs noms. Un glisser-déposer permet de regrouper ces alias pour les comptabiliser ensemble.</p>
+      <p>Chaque contributeur garde la même couleur sur les graphiques et dans le code source. On peut ainsi repérer les lignes modifiées par une personne directement dans un fichier.</p>
+      <h2>Mise à jour des dépôts</h2>
+      <p>Git Argus conserve l’historique des commits en local. Lors d’une mise à jour, seuls les nouveaux commits viennent compléter les données déjà enregistrées.</p>
+      <p>L’interface en JavaScript communique avec une API en Python développée avec FastAPI.</p>
+      <p>Sous Windows, un exécutable permet de lancer directement l’application.</p>
+      <a class="back" href="index.html#projets">← Retour aux projets</a>
+    </article>
+  </main>
+  <footer>
+    <span>© Martin Piat · Modèle d’origine <a href="https://html5up.net">HTML5 UP</a></span>
+    <a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a>
+  </footer>
+</body>
+</html>

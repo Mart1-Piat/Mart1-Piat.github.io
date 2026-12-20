@@ -1,123 +1,57 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Martin Piat - Contact</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<script>
-			(function() {
-				try {
-					if (window.localStorage.getItem('site-theme') === 'dark')
-						document.documentElement.classList.add('theme-dark');
-				} catch (error) {}
-			})();
-		</script>
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload contact-page">
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-				<header id="header">
-					<div class="inner">
-
-						<!-- Logo -->
-							<a href="index.html" class="logo">
-								<span class="symbol"><img src="images/extraterrestrial-alien.svg" alt="" /></span><span class="title">Take me home!</span>
-							</a>
-
-						<!-- Nav -->
-							<nav>
-								<ul>
-									<li><a href="#menu"></a></li>
-								</ul>
-							</nav>
-
-					</div>
-				</header>
-
-			<!-- Menu -->
-				<nav id="menu">
-					<h2>Menu</h2>
-					<ul>
-						<li><a href="index.html">Accueil - Mes projets</a></li>
-						<li><a href="page-apropos.html">Qui suis-je?</a></li>
-						<li><a href="contact.html">Contact</a></li>
-					</ul>
-				</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-							<h1>Contact & liens</h1>
-							<div class="contents">
-								<div class="flex-container">
-									<div id="divContact">
-										<h2>Email</h2>
-										<h4><a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a></h4> 
-										<h3>‎</h3>
-										<h2>Téléphone</h2>
-										<h4><a href="tel:+33652016530">+33 6 52 01 65 30</a></h4>
-									</div>
-									<div id="divGit">
-										<h2>Page Github</h2>
-										<h3><a href="https://github.com/Mart1-Piat">Mart1-Piat</a></h3>
-									</div>
-									<div id="divLI">
-										<h2>Page Linkedin</h2>
-										<h3><a href="www.linkedin.com/in/martin-piat-3b954a219">Martin Piat</a></h3>
-									</div>
-								</div>
-							</div>
-							
-							
-						</div>
-					</div>
-
-				<!-- Footer -->
-				<footer id="footer">
-					<div class="inner">
-						<section>
-							<h2><a href="contact.html">Contact</a></h2>
-							<ul class="icons">
-								<li><a href="https://github.com/Mart1-Piat/" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-								<li><a href="+33 6 52 01 65 30" onclick=toClipboard(event,this) class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
-								<li><a href="martin98piat@gmail.com" onclick = toClipboard(event,this) class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-						</section>
-						<ul class="copyright">
-							<li>&copy; Untitled. All rights reserved</li><li>Design template: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-				</footer>
-		</div>
-
-	<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-
-
-		<!-- copier infos boutons footer -->
-		<script>
-			function toClipboard(event, element) {
-			event.preventDefault();
-
-			var text = element.getAttribute('href');
-			navigator.clipboard.writeText(text);
-
-			alert("Copié dans le presse-papier!");
-			}
-		</script>
-
-	</body>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Martin Piat</title>
+  <meta name="description" content="Échanger avec Martin Piat par e-mail ou téléphone et retrouver ses profils GitHub et LinkedIn.">
+  <link rel="icon" href="images/extraterrestrial-alien.svg">
+  <script src="assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Martin Piat, accueil"><span>MP</span> Martin Piat</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="page-apropos.html">À propos</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <button id="theme" type="button" aria-label="Mode sombre"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+  <main>
+    <section class="story">
+      <p class="label">Martin Piat</p>
+      <h1>Contact et liens</h1>
+      <p class="lead">Vous pouvez me contacter par mail, par téléphone ou sur LinkedIn.</p>
+      <div class="panels channels">
+        <a href="mailto:martin98piat@gmail.com">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          <div><h2>E-mail</h2><span>martin98piat@gmail.com</span></div>
+        </a>
+        <a href="tel:+33652016530">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+          <div><h2>Téléphone</h2><span>+33 6 52 01 65 30</span></div>
+        </a>
+        <a href="https://github.com/Mart1-Piat">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <div><h2>GitHub</h2><span>Mart1-Piat</span></div>
+        </a>
+        <a href="https://www.linkedin.com/in/martin-piat-3b954a219">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+          <div><h2>LinkedIn</h2><span>Martin Piat</span></div>
+        </a>
+      </div>
+      <div class="actions">
+        <a class="secondary" href="resources/CV_Martin_PIAT.pdf">Consulter mon CV <i class="far fa-file-pdf" aria-hidden="true"></i></a>
+        <a class="back" href="page-apropos.html">Mon parcours →</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© Martin Piat · Modèle d’origine <a href="https://html5up.net">HTML5 UP</a></span>
+    <a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a>
+  </footer>
+</body>
 </html>

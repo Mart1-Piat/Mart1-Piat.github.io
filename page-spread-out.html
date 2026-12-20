@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spread Out · Jeu multijoueur · Martin Piat</title>
+  <meta name="description" content="Dans Spread Out, tous les joueurs partagent le même écran et chacun utilise son téléphone comme manette. Les survivants doivent échapper à l’infecté jusqu’à la fin du compte à rebours.">
+  <link rel="icon" href="images/extraterrestrial-alien.svg">
+  <script src="assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Martin Piat, accueil"><span>MP</span> Martin Piat</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="page-apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme" type="button" aria-label="Mode sombre"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+  <main>
+    <article class="story">
+      <a class="back" href="index.html#projets">← Tous les projets</a>
+      <p class="label">Jeu multijoueur local</p>
+      <h1>Spread Out</h1>
+      <p class="lead">Dans Spread Out, tous les joueurs partagent le même écran et chacun utilise son téléphone comme manette. Les survivants doivent échapper à l’infecté jusqu’à la fin du compte à rebours.</p>
+      <div class="tags"><span>Godot</span><span>GDScript</span><span>JavaScript</span><span>WebSocket</span></div>
+      <figure>
+        <a href="images/spread-out-1.webp"><img src="images/spread-out-1.webp" alt="Plan de la première arène de Spread Out avec ses couloirs et ses salles de laboratoire"></a>
+        <figcaption>Décor de la première arène, réalisé sous Godot.</figcaption>
+      </figure>
+      <h2>Déroulement d’une partie</h2>
+      <p>Au début de la partie, un joueur est désigné au hasard pour incarner l’infecté. Son champ de vision est réduit et il doit toucher le plus de survivants possible pour les contaminer.</p>
+      <p>Les survivants peuvent récupérer des bonus dans l’arène pour échapper à l’infecté. Ils gagnent des points en fonction de leur temps de survie. Un classement individuel s’affiche en fin de partie.</p>
+      <h2>Le téléphone comme manette</h2>
+      <p>Il suffit de scanner le QR code affiché sur l’écran commun pour ouvrir la manette dans le navigateur du téléphone, sans application à installer.</p>
+      <figure>
+        <a href="images/spread-out-2.webp"><img loading="lazy" src="images/spread-out-2.webp" alt="Plan de la seconde arène avec les lits et les cloisons de l’hôpital"></a>
+        <figcaption>Décor de la seconde arène.</figcaption>
+      </figure>
+      <h2>Communication avec le jeu</h2>
+      <p>La manette en HTML et JavaScript transmet les commandes des joueurs par WebSocket. Le jeu, développé en GDScript sous Godot, gère les déplacements, les collisions et le décompte des points dans les deux arènes.</p>
+      <a class="back" href="index.html#projets">← Retour aux projets</a>
+    </article>
+  </main>
+  <footer>
+    <span>© Martin Piat · Modèle d’origine <a href="https://html5up.net">HTML5 UP</a></span>
+    <a href="mailto:martin98piat@gmail.com">martin98piat@gmail.com</a>
+  </footer>
+</body>
+</html>

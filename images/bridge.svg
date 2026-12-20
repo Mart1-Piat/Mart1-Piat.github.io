@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390">
+  <defs>
+    <linearGradient id="felt" x2="1" y2="1">
+      <stop stop-color="#122456"/><stop offset="1" stop-color="#5556c7"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#b3c9ff" opacity=".32"/>
+    </pattern>
+    <g id="card">
+      <rect x="-76" y="-111" width="152" height="222" rx="14" fill="#050b27" opacity=".25" transform="translate(2 8)"/>
+      <rect x="-76" y="-111" width="152" height="222" rx="14" fill="#fffcf6" stroke="#cccde1" stroke-width="2"/>
+      <text x="-63" y="-72" font-size="35">A</text>
+    </g>
+  </defs>
+  <rect width="720" height="390" fill="url(#felt)"/>
+  <rect width="720" height="390" fill="url(#grid)"/>
+  <g fill="none" stroke="#8bdaf6" stroke-width="3" opacity=".7">
+    <path d="M0 148H92L143 97H270M0 217H125L185 277H480L580 177H720M720 250H620L580 290H419"/>
+    <g fill="#aaf2ff"><circle cx="92" cy="148" r="6"/><circle cx="125" cy="217" r="6"/><circle cx="580" cy="177" r="6"/><circle cx="620" cy="250" r="6"/></g>
+  </g>
+  <g font-family="Georgia, serif" font-weight="bold" fill="#19264b" font-size="38">
+    <g transform="translate(242 213) rotate(-23)"><use href="#card"/><text x="-63" y="-39">♣</text><text x="-42" y="46" font-size="110">♣</text></g>
+    <g transform="translate(319 184) rotate(-8)" fill="#d33550"><use href="#card"/><text x="-60" y="-39">♦</text><text x="-42" y="46" font-size="110">♦</text></g>
+    <g transform="translate(400 184) rotate(8)"><use href="#card"/><text x="-60" y="-39">♠</text><text x="-42" y="46" font-size="110">♠</text></g>
+    <g transform="translate(478 213) rotate(23)" fill="#d33550"><use href="#card"/><text x="-63" y="-39">♥</text><text x="-44" y="46" font-size="110">♥</text></g>
+  </g>
+</svg>
