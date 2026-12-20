@@ -156,7 +156,9 @@ nav [aria-current] { color: var(--blue); text-decoration: underline; text-underl
 .profile-head .label { margin-top: 0 }
 .profile-head img { aspect-ratio: 1; object-fit: cover }
 .timeline { display: grid; grid-template-columns: auto 1fr; gap: 16px 32px }
-.timeline dt { color: var(--blue); font-weight: bold }
+.timeline dt, .timeline a { color: var(--blue); font-weight: bold }
+.timeline a { white-space: nowrap }
+.timeline a:hover { text-decoration: underline }
 .timeline dd { margin: 0 }
 .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px }
 .panels > * { background: var(--surface); padding: 24px; border-radius: 18px; border: 1px solid var(--line) }
